@@ -1,0 +1,11 @@
+.git
+**/.git
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules
+**/vendor
+**/dist
+**/.DS_Store
+**/tmp_cookies.txt
+**/.phpunit.result.cache
